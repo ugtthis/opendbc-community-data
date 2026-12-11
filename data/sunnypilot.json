@@ -3,7 +3,7 @@
     "url": "https://github.com/sunnypilot/sunnypilot/blob/master/docs/CARS.md",
     "generator": "markdown_to_json.py",
     "source": "sunnypilot",
-    "total": "359 cars"
+    "total": "363 cars"
   },
   "footnote_definitions": {
     "1": "openpilot Longitudinal Control (Alpha) is available behind a toggle; the toggle is only available in non-release branches such as `nightly-dev`.",
@@ -3583,6 +3583,39 @@
       "years_not_in_upstream": []
     },
     {
+      "name": "Hyundai Ioniq 5 N (with HDA II) 2024-25",
+      "make": "Hyundai",
+      "model": "Ioniq 5 N",
+      "model_variant": "(with HDA II)",
+      "model_variant_list": [
+        "with HDA II"
+      ],
+      "years": "2024-25",
+      "year_list": [
+        2024,
+        2025
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Highway Driving Assist II",
+      "supported_package_list": [
+        "Highway Driving Assist II"
+      ],
+      "acc": "openpilot available",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2024,
+        2025
+      ]
+    },
+    {
       "name": "Hyundai Ioniq 6 (with HDA II) 2023-24",
       "make": "Hyundai",
       "model": "Ioniq 6",
@@ -5084,6 +5117,39 @@
       "years_not_in_upstream": []
     },
     {
+      "name": "Kia K5 (without HDA II) 2025-26",
+      "make": "Kia",
+      "model": "K5",
+      "model_variant": "(without HDA II)",
+      "model_variant_list": [
+        "without HDA II"
+      ],
+      "years": "2025-26",
+      "year_list": [
+        2025,
+        2026
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Smart Cruise Control (SCC)",
+      "supported_package_list": [
+        "Smart Cruise Control (SCC)"
+      ],
+      "acc": "openpilot available",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2025,
+        2026
+      ]
+    },
+    {
       "name": "Kia K5 Hybrid 2020-22",
       "make": "Kia",
       "model": "K5 Hybrid",
@@ -5775,6 +5841,71 @@
         "model": []
       },
       "years_not_in_upstream": []
+    },
+    {
+      "name": "Kia Sorento (without HDA II) 2024-25",
+      "make": "Kia",
+      "model": "Sorento",
+      "model_variant": "(without HDA II)",
+      "model_variant_list": [
+        "without HDA II"
+      ],
+      "years": "2024-25",
+      "year_list": [
+        2024,
+        2025
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Smart Cruise Control (SCC)",
+      "supported_package_list": [
+        "Smart Cruise Control (SCC)"
+      ],
+      "acc": "openpilot available",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "name": "Kia Sorento (without HDA II, Middle East only) 2024",
+      "make": "Kia",
+      "model": "Sorento",
+      "model_variant": "(without HDA II, Middle East only)",
+      "model_variant_list": [
+        "without HDA II",
+        "Middle East only"
+      ],
+      "years": "2024",
+      "year_list": [
+        2024
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Smart Cruise Control (SCC)",
+      "supported_package_list": [
+        "Smart Cruise Control (SCC)"
+      ],
+      "acc": "openpilot available",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2024
+      ]
     },
     {
       "name": "Kia Sorento Hybrid 2021-23",
