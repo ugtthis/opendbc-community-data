@@ -3,7 +3,7 @@
     "url": "https://github.com/BluePilotDev/bluepilot/blob/bp-dev/docs/CARS.md",
     "generator": "markdown_to_json.py",
     "source": "bluepilot",
-    "total": "362 cars"
+    "total": "363 cars"
   },
   "footnote_definitions": {
     "1": "openpilot Longitudinal Control (Alpha) is available behind a toggle; the toggle is only available in non-release branches such as `nightly-dev`.",
@@ -3581,6 +3581,39 @@
         "model": []
       },
       "years_not_in_upstream": []
+    },
+    {
+      "name": "Hyundai Ioniq 5 N (with HDA II) 2024-25",
+      "make": "Hyundai",
+      "model": "Ioniq 5 N",
+      "model_variant": "(with HDA II)",
+      "model_variant_list": [
+        "with HDA II"
+      ],
+      "years": "2024-25",
+      "year_list": [
+        2024,
+        2025
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Highway Driving Assist II",
+      "supported_package_list": [
+        "Highway Driving Assist II"
+      ],
+      "acc": "openpilot available",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2024,
+        2025
+      ]
     },
     {
       "name": "Hyundai Ioniq 6 (with HDA II) 2023-24",
