@@ -3,7 +3,7 @@
     "url": "https://github.com/BluePilotDev/bluepilot/blob/bp-dev/docs/CARS.md",
     "generator": "markdown_to_json.py",
     "source": "bluepilot",
-    "total": "366 cars"
+    "total": "367 cars"
   },
   "footnote_definitions": {
     "1": "openpilot Longitudinal Control (Alpha) is available behind a toggle; the toggle is only available in non-release branches such as `nightly-dev`.",
@@ -4021,6 +4021,41 @@
         "model": []
       },
       "years_not_in_upstream": []
+    },
+    {
+      "name": "Hyundai Kona Electric (without HDA II) 2024-26",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "model_variant": "(without HDA II)",
+      "model_variant_list": [
+        "without HDA II"
+      ],
+      "years": "2024-26",
+      "year_list": [
+        2024,
+        2025,
+        2026
+      ],
+      "hardware_needed": "comma four",
+      "supported_package": "Smart Cruise Control (SCC)",
+      "supported_package_list": [
+        "Smart Cruise Control (SCC)"
+      ],
+      "acc": "Stock",
+      "no_acc_below": "0 mph",
+      "no_alc_below": "0 mph",
+      "auto_resume_available": true,
+      "video": null,
+      "setup_video": null,
+      "footnotes": {
+        "make": [],
+        "model": []
+      },
+      "years_not_in_upstream": [
+        2024,
+        2025,
+        2026
+      ]
     },
     {
       "name": "Hyundai Kona Hybrid 2020",
